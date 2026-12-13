@@ -21,7 +21,7 @@ values:
 
 ```powershell
 aws cloudformation deploy `
-  --template-file infra/aws-pipeline.yaml `
+  --template-file aws-pipeline.yaml `
   --stack-name radhya-static-site `
   --capabilities CAPABILITY_IAM `
   --parameter-overrides `
